@@ -1,0 +1,8 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+# Never commit drafts, editor notes or confidential client information
+drafts/
+editor-notes/
