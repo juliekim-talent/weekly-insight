@@ -1,0 +1,27 @@
+# Apex Semiconductor Weekly - GitHub Pages site (Jekyll, built by GitHub Pages)
+title: Apex Semiconductor Weekly
+description: >-
+  A weekly brief on the semiconductor news that matters for executives and key
+  talent across the Asian value chain. Curated by Apex Consulting.
+author: Apex Consulting
+lang: en
+timezone: Asia/Singapore
+
+# Each issue gets a stable dated URL: /YYYY/MM/DD/apex-semiconductor-weekly/
+permalink: /:year/:month/:day/:title/
+
+# Filled in once the repository exists.
+# Project site: url "https://<owner>.github.io", baseurl "/weekly-insight"
+# Custom domain or <owner>.github.io repo: baseurl ""
+url: "https://juliekim-talent.github.io"
+baseurl: "/weekly-insight"
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - drafts/
+  - editor-notes/
